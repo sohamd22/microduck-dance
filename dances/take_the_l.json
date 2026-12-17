@@ -1,0 +1,11 @@
+{
+  "title": "Take the L",
+  "clip": "take the L*",
+  "clip_left": 42,
+  "bpm": 75,
+  "start": 0,
+  "beats": 16,
+  "show": 9,
+  "network": "take_the_l.onnx",
+  "loop": 8
+}

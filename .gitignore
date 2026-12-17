@@ -1,0 +1,15 @@
+# Fortnite's clips, and everything made from them
+clips/
+out/
+training/points/
+training/targets/
+
+# fetched by setup.sh
+microduck_rl/
+balance/
+
+runs/
+old/
+__pycache__/
+*.task
+.DS_Store

@@ -1,0 +1,48 @@
+{
+  "title": "Headbanger",
+  "clip": "headbanger*",
+  "clip_left": 42,
+  "bpm": 150,
+  "start": 0.62,
+  "beats": 74,
+  "show": 16,
+  "moves": [
+    {
+      "move": "nod",
+      "beat": 0,
+      "beats": 74,
+      "amount": 2.4,
+      "early": 0.17
+    },
+    {
+      "move": "low",
+      "beat": 7.5,
+      "beats": 8,
+      "amount": 1.25
+    },
+    {
+      "move": "low",
+      "beat": 23.5,
+      "beats": 8,
+      "amount": 1.25
+    },
+    {
+      "move": "low",
+      "beat": 39.5,
+      "beats": 8,
+      "amount": 1.25
+    },
+    {
+      "move": "low",
+      "beat": 55.5,
+      "beats": 8,
+      "amount": 1.25
+    },
+    {
+      "move": "low",
+      "beat": 71.5,
+      "beats": 2.5,
+      "amount": 1.25
+    }
+  ]
+}

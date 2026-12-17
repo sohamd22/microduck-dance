@@ -1,0 +1,11 @@
+{
+  "title": "Griddy",
+  "clip": "griddy*",
+  "clip_left": 42,
+  "bpm": 79.14914667326244,
+  "start": 0.33,
+  "beats": 16,
+  "show": 12,
+  "network": "griddy.onnx",
+  "loop": 8
+}

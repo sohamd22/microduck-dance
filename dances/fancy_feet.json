@@ -1,0 +1,14 @@
+{
+  "title": "Fancy Feet",
+  "clip": "fancy feet*",
+  "clip_left": 42,
+  "bpm": 113.50737797956869,
+  "start": 0.27,
+  "beats": 31,
+  "show": 12,
+  "curves": {
+    "cycle": 2,
+    "knots": 10,
+    "network": "stand"
+  }
+}

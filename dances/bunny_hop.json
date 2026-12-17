@@ -1,0 +1,11 @@
+{
+  "title": "Bunny Hop",
+  "clip": "bunny hop*",
+  "clip_left": 42,
+  "bpm": 112.5,
+  "start": 0.343,
+  "beats": 24,
+  "show": 12,
+  "network": "bunny_hop.onnx",
+  "loop": 8
+}
